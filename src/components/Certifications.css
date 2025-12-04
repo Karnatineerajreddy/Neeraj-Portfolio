@@ -1,0 +1,107 @@
+.cert-section {
+  padding: 120px 0;
+  background: #0b0f15;
+  color: #fff;
+  text-align: center;
+}
+
+.cert-title {
+  font-size: 44px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  background: linear-gradient(90deg,#6fb1ff,#9b6bff,#ff6bb4);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+
+.cert-square {
+  padding: 32px;
+  border-radius: 22px;
+
+  background: linear-gradient(
+    135deg,
+    rgba(32, 20, 55, 0.60),
+    rgba(15, 10, 25, 0.60)
+  );
+
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: blur(14px);
+
+  box-shadow:
+    0 12px 40px rgba(0,0,0,0.55),
+    0 0 55px rgba(120,60,200,0.20);
+
+  text-align: left;
+  transition: 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.cert-square:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 18px 55px rgba(0,0,0,0.75),
+    0 0 70px rgba(150,80,255,0.35);
+}
+
+
+.cert-square-icon {
+  font-size: 36px;
+  margin-bottom: 16px;
+}
+
+
+.cert-square-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.cert-square-issuer {
+  color: #b19aff;
+  font-size: 16px;
+  margin-bottom: 4px;
+}
+
+
+.cert-square-date {
+  color: #c7c7d5;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.cert-square-btn {
+  display: inline-block;
+  padding: 10px 18px;
+  border-radius: 12px;
+
+  background: rgba(255,255,255,0.12);
+  border: 1px solid rgba(255,255,255,0.15);
+  color: white;
+
+  text-decoration: none;
+  transition: 0.25s ease;
+  text-align: center;
+}
+
+.cert-square-btn:hover {
+  background: rgba(255,255,255,0.22);
+}
+
+
+@media (max-width: 800px) {
+  .cert-grid {
+    grid-template-columns: 1fr;
+  }
+}

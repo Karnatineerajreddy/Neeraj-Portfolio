@@ -1,0 +1,200 @@
+
+
+.about-section {
+  padding: 140px 0;
+  background: #0b0f15;
+  color: #fff;
+}
+
+.about-wrapper {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  gap: 120px; 
+}
+
+
+.about-left {
+  flex: 1.1; 
+}
+
+.about-photo-wrapper {
+  flex: 0.9;
+  display: flex;
+  justify-content: center; 
+  animation: fadeUp 1.2s ease forwards;
+  opacity: 0;
+}
+
+.about-photo {
+  width: 380px;
+  height: 430px;
+  object-fit: cover;
+  border-radius: 20px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.4),
+              0 0 50px rgba(130,70,255,0.22);
+  border: 1px solid rgba(255,255,255,0.08);
+  transition: 0.3s ease;
+}
+
+.about-photo:hover {
+  transform: translateY(-8px);
+}
+
+
+.about-title {
+  font-size: 42px;
+  font-weight: 800;
+  background: linear-gradient(90deg,#6fb1ff,#9b6bff,#ff6bb4);
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 20px;
+}
+
+.about-description {
+  font-size: 18px;
+  line-height: 1.8;
+  max-width: 620px;
+  color: #ccccdd;
+}
+
+.edu-title {
+  margin-top: 50px;
+  margin-bottom: 20px;
+  font-size: 28px;
+  font-weight: 700;
+  color: #d9d9ff;
+}
+
+
+.edu-cards {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr); 
+  gap: 24px;
+}
+
+.edu-card {
+  background: linear-gradient(140deg, rgba(50,30,80,0.35), rgba(20,20,45,0.35));
+  border-radius: 20px;
+  padding: 24px;
+  border: 1px solid rgba(255,255,255,0.1);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 30px rgba(0,0,0,0.35);
+  transition: 0.25s ease;
+}
+.edu-card:hover {
+  transform: translateY(-8px);
+  box-shadow:
+    0 18px 55px rgba(0, 0, 0, 0.75),
+    0 0 70px rgba(150, 80, 255, 0.30);
+}
+
+
+.edu-icon {
+  font-size: 30px;
+  opacity: 0.8;
+  margin-bottom: 10px;
+}
+
+.edu-degree {
+  font-size: 18px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.edu-school {
+  font-size: 15px;
+  color: #b8b8d5;
+  margin-bottom: 12px;
+}
+
+.edu-gpa {
+  font-size: 26px;
+  font-weight: 800;
+  background: linear-gradient(90deg,#6fb1ff,#ff6bb4);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+
+.gpa-label {
+  margin-top: 3px;
+  color: #aaa;
+  font-size: 14px;
+}
+
+@keyframes fadeUp {
+  0% { opacity: 0; transform: translateY(30px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 1000px) {
+  .about-wrapper {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .edu-cards {
+    grid-template-columns: 1fr;
+  }
+
+  .about-photo-wrapper {
+    justify-content: center;
+  }
+
+  .about-photo {
+    width: 300px;
+    height: 350px;
+  }
+}
+
+@media (max-width: 1200px) {
+  .about-wrapper {
+    gap: 60px; 
+  }
+
+  .about-photo {
+    width: 340px;
+    height: 390px;
+  }
+}
+
+@media (max-width: 900px) {
+  .about-wrapper {
+    flex-direction: column; 
+    text-align: center;
+    gap: 40px;
+  }
+
+  .about-left {
+    flex: none;
+  }
+
+  .about-photo-wrapper {
+    justify-content: center !important; 
+    width: 100%;
+  }
+
+  .about-photo {
+    width: 320px;
+    height: 370px;
+  }
+}
+
+@media (max-width: 600px) {
+  .about-section {
+    padding: 100px 0;
+  }
+
+  .about-photo {
+    width: 260px;
+    height: 310px;
+  }
+
+  .about-description {
+    font-size: 16px;
+  }
+
+  .about-title {
+    font-size: 34px;
+  }
+}
